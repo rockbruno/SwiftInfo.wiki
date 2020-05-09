@@ -1,0 +1,5 @@
+# isInSilentMode
+
+``` swift
+var isInSilentMode
+```

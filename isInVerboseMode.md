@@ -1,0 +1,5 @@
+# isInVerboseMode
+
+``` swift
+var isInVerboseMode
+```

@@ -1,0 +1,5 @@
+# isInPullRequestMode
+
+``` swift
+var isInPullRequestMode
+```
